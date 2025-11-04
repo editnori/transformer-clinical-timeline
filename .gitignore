@@ -1,0 +1,7 @@
+artifacts/
+data/
+__pycache__/
+*.log
+*.pkl
+*.npz
+.DS_Store
